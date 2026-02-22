@@ -21,3 +21,4 @@ An end-to-end Data Engineering project that transforms fragmented warehouse data
 2. Activate venv: `source venv/bin/activate`
 3. Run the pipeline: `python main.py`
 4. Launch dashboard: `streamlit run src/dashboard.py`
+<img width="1324" height="1184" alt="dashboard_preview" src="https://github.com/user-attachments/assets/b57da0b5-4bc2-4ef4-b65b-d558217ea436" />
